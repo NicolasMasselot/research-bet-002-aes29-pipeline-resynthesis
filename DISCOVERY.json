@@ -1,0 +1,13 @@
+{
+  "title": "Exact-mask pipeline resynthesis of a 29-AND AES S-box",
+  "series": "Research Bet #002",
+  "discovery_date": "2026-07-31",
+  "headline_candidate": "circuits/aes-sbox-fwd-g191-a29-x158-n4-d30-ad6.slp",
+  "headline_sha256": "c2d31516176f4bef5c224ebf2c3f9a6ca61dbce921632ce597ca12a5be4abf8f",
+  "headline_seed": 30219589,
+  "metrics": {"and": 29, "xor": 158, "not": 4, "total_gates": 191, "ordinary_depth": 30, "and_depth": 6},
+  "pareto_companion": {"and": 29, "xor": 159, "not": 4, "ordinary_depth": 29, "and_depth": 6, "seed": 30220438, "sha256": "1ef6f80648babe70dca749db0e02846a60b14edf1ea9fd07afc3754b4e0168e5"},
+  "method": "seeded joint-output CSE followed by exact-mask depth rewiring, dead-code-exposing resubstitution, and fixed-point depth repair",
+  "verification": ["fixed SHA-256", "strict acyclic SLP parser", "exact counts and depths", "all 256 AES inputs", "complete normalized 29-AND graph identity"]
+}
+

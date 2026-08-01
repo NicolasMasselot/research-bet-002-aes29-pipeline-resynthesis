@@ -1,0 +1,54 @@
+{
+  "best": {
+    "AND": 29,
+    "NOT": 4,
+    "XOR": 158,
+    "and_depth": 6,
+    "count_rewrites": 1,
+    "depth": 30,
+    "first_depth_rewrites": 82,
+    "initial_output_xor": 66,
+    "output_depths": [
+      29,
+      30,
+      30,
+      28,
+      29,
+      28,
+      29,
+      29
+    ],
+    "second_depth_rewrites": 3,
+    "seed": 30219589,
+    "sha256": "c2d31516176f4bef5c224ebf2c3f9a6ca61dbce921632ce597ca12a5be4abf8f"
+  },
+  "max_output_xor": 66,
+  "qualifying_output_networks": 1,
+  "records": [
+    {
+      "AND": 29,
+      "NOT": 4,
+      "XOR": 158,
+      "and_depth": 6,
+      "count_rewrites": 1,
+      "depth": 30,
+      "first_depth_rewrites": 82,
+      "initial_output_xor": 66,
+      "output_depths": [
+        29,
+        30,
+        30,
+        28,
+        29,
+        28,
+        29,
+        29
+      ],
+      "second_depth_rewrites": 3,
+      "seed": 30219589,
+      "sha256": "c2d31516176f4bef5c224ebf2c3f9a6ca61dbce921632ce597ca12a5be4abf8f"
+    }
+  ],
+  "seed_start": 30219589,
+  "trials": 1
+}

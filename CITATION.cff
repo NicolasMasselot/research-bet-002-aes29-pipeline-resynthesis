@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these circuits, please cite this release."
+title: "Research Bet #002: Exact-mask pipeline resynthesis of a 29-AND AES S-box"
+type: software
+version: 1.0.0
+date-released: 2026-08-03
+authors:
+  - family-names: Masselot
+    given-names: Nicolas
+license: MIT
+repository-code: "https://github.com/NicolasMasselot/research-bet-002-aes29-pipeline-resynthesis"
