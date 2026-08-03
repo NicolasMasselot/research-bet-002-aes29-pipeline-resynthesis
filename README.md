@@ -1,5 +1,23 @@
 # Research Bet #002: Pipeline Resynthesis of a 29-AND AES S-box
 
+## What is this?
+
+AES, the widely used encryption standard, transforms each byte through a
+nonlinear function called the S-box. That function can be implemented as a
+Boolean circuit built from elementary AND, XOR, and NOT gates. Different
+circuits may compute exactly the same S-box while making different trade-offs
+between nonlinear cost, total size, and latency.
+
+## Why does it matter?
+
+AND gates are nonlinear and can be much more expensive than affine XOR and NOT
+gates in secure multiparty computation, zero-knowledge proofs, and homomorphic
+encryption. Ordinary circuit depth also affects latency. A useful circuit can
+therefore minimize AND gates while separately improving its affine-gate count
+or depth.
+
+## What is new here?
+
 This repository releases two verified forward AES S-box circuits on the
 fixed 29-AND nonlinear graph:
 
@@ -12,6 +30,13 @@ The headline circuit improves Research Bet #001 by another three XOR gates
 and one depth level. Relative to the public 29-AND implementation, it saves 37
 XOR gates and five ordinary-depth levels without changing any nonlinear
 factor.
+
+These are multiplicative-complexity trade-offs, not claims to be the smallest
+or shallowest AES S-box circuits overall. Established 32-AND circuits use fewer
+total gates and can have lower ordinary depth, while these constructions use
+three fewer nonlinear gates.
+
+Archived release: <https://doi.org/10.5281/zenodo.21780831>
 
 ## Verify
 
@@ -57,6 +82,8 @@ release-file hashes are listed in `MANIFEST.sha256`.
 ## Public positioning
 
 The scientific result is the circuit and the new exact-mask pipeline method.
-Workflow timing, paid-compute cost, and the solo AI-guided process are
-secondary methodological observations.
+Discovery-process metadata, including AI assistance, is secondary and is
+documented separately in `CONTRIBUTIONS.md`. Correctness and metrics are
+established by deterministic verification, not by model judgment.
 
+Series overview: <https://github.com/NicolasMasselot/boolean-circuit-discovery>
